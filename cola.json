@@ -29,6 +29,15 @@
    "estado": "pendiente",
    "creado_en": "2026-12-20T15:32+01:00",
    "aprobado_en": null
+  },
+  {
+   "id": "2026-12-20_vela",
+   "titulo": "La vela",
+   "estado": "aprobado",
+   "creado_en": "2026-12-20T18:55+01:00",
+   "aprobado_en": "2026-12-20T18:54+01:00",
+   "paquete": "videos/2026-12-20_vela/PUBLICAR.json",
+   "nota": "Aprobado por el dueño en el chat («apruebo publicar 2026-12-20_vela») el 20-12-2026 a las 18:54. X no conectado en Metricool: solo YouTube, TikTok e Instagram."
   }
  ]
 }
