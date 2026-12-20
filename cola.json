@@ -1,53 +1,68 @@
 {
- "cola": [
-  {
-   "id": "2026-12-19_cuerda",
-   "titulo": "La cuerda",
-   "estado": "programado",
-   "creado_en": "2026-12-20T11:44+01:00",
-   "aprobado_en": null,
-   "programado_en": "2026-12-20T13:33+01:00",
-   "nota": "Programado a petición expresa del dueño en el chat el 20-12-2026 a las 13:26.",
-   "redes": {
-    "youtube": {
-     "hora": "2026-12-20T16:00+01:00",
-     "metricool_id": 476945376
+  "cola": [
+    {
+      "id": "2026-12-19_cuerda",
+      "titulo": "La cuerda",
+      "estado": "programado",
+      "creado_en": "2026-12-20T11:44+01:00",
+      "aprobado_en": null,
+      "programado_en": "2026-12-20T13:33+01:00",
+      "nota": "Programado a petición expresa del dueño en el chat el 20-12-2026 a las 13:26.",
+      "redes": {
+        "youtube": {
+          "hora": "2026-12-20T16:00+01:00",
+          "metricool_id": 476945376
+        },
+        "tiktok": {
+          "hora": "2026-12-20T18:00+01:00",
+          "metricool_id": 476945659
+        },
+        "instagram": {
+          "hora": "2026-12-20T18:00+01:00",
+          "metricool_id": 476945590
+        }
+      }
     },
-    "tiktok": {
-     "hora": "2026-12-20T18:00+01:00",
-     "metricool_id": 476945659
+    {
+      "id": "2026-12-20_cuerda2",
+      "titulo": "Lo que pasó de verdad",
+      "estado": "borrador_metricool",
+      "creado_en": "2026-12-20T15:32+01:00",
+      "aprobado_en": null,
+      "metricool_borradores": {
+        "youtube": {
+          "id": 477585405,
+          "fecha": "2026-12-22T16:00"
+        },
+        "tiktok": {
+          "id": 477585430,
+          "fecha": "2026-12-22T18:00"
+        },
+        "instagram": {
+          "id": 477585449,
+          "fecha": "2026-12-22T18:00"
+        }
+      },
+      "nota": "Borradores (no se publican). Falta «apruebo publicar 2026-12-20_cuerda2» para pasarlos a programados."
     },
-    "instagram": {
-     "hora": "2026-12-20T18:00+01:00",
-     "metricool_id": 476945590
+    {
+      "id": "2026-12-20_vela",
+      "titulo": "La vela",
+      "estado": "aprobado",
+      "creado_en": "2026-12-20T18:55+01:00",
+      "aprobado_en": "2026-12-20T18:54+01:00",
+      "paquete": "videos/2026-12-20_vela/PUBLICAR.json",
+      "nota": "Aprobado por el dueño en el chat («apruebo publicar 2026-12-20_vela») el 20-12-2026 a las 18:54. X no conectado en Metricool: solo YouTube, TikTok e Instagram."
+    },
+    {
+      "id": "2026-12-20_ojos",
+      "titulo": "Los ojos (Parte 1)",
+      "estado": "aprobado",
+      "creado_en": "2026-12-20T20:50+01:00",
+      "aprobado_en": "2026-12-20T22:40+01:00",
+      "paquete": "videos/2026-12-20_ojos/PUBLICAR.json",
+      "serie": "El impostor de Linares (2 partes)",
+      "nota": "Re-aprobado por el dueño («apruebo publicar 2026-12-20_ojos») el 20-12-2026 a las 22:40 con el cierre de casos reales (v2, 67,2 s). Parte 1 de 2: la parte 2 debe salir 1-2 días después."
     }
-   }
-  },
-  {
-   "id": "2026-12-20_cuerda2",
-   "titulo": "Lo que pasó de verdad",
-   "estado": "pendiente",
-   "creado_en": "2026-12-20T15:32+01:00",
-   "aprobado_en": null
-  },
-  {
-   "id": "2026-12-20_vela",
-   "titulo": "La vela",
-   "estado": "aprobado",
-   "creado_en": "2026-12-20T18:55+01:00",
-   "aprobado_en": "2026-12-20T18:54+01:00",
-   "paquete": "videos/2026-12-20_vela/PUBLICAR.json",
-   "nota": "Aprobado por el dueño en el chat («apruebo publicar 2026-12-20_vela») el 20-12-2026 a las 18:54. X no conectado en Metricool: solo YouTube, TikTok e Instagram."
-  },
-  {
-   "id": "2026-12-20_ojos",
-   "titulo": "Los ojos (Parte 1)",
-   "estado": "aprobado",
-   "creado_en": "2026-12-20T20:50+01:00",
-   "aprobado_en": "2026-12-20T22:40+01:00",
-   "paquete": "videos/2026-12-20_ojos/PUBLICAR.json",
-   "serie": "El impostor de Linares (2 partes)",
-   "nota": "Re-aprobado por el dueño («apruebo publicar 2026-12-20_ojos») el 20-12-2026 a las 22:40 con el cierre de casos reales (v2, 67,2 s). Parte 1 de 2: la parte 2 debe salir 1-2 días después."
-  }
- ]
+  ]
 }
