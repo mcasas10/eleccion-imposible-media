@@ -42,12 +42,12 @@
   {
    "id": "2026-12-20_ojos",
    "titulo": "Los ojos (Parte 1)",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado_en": "2026-12-20T20:50+01:00",
-   "aprobado_en": null,
+   "aprobado_en": "2026-12-20T22:40+01:00",
    "paquete": "videos/2026-12-20_ojos/PUBLICAR.json",
    "serie": "El impostor de Linares (2 partes)",
-   "nota": "Vuelve a pendiente (20-12-2026 20:54): el dueño pide cambiar la firma por la frase de cierre de casos reales. Re-aprobar tras ver el final nuevo."
+   "nota": "Re-aprobado por el dueño («apruebo publicar 2026-12-20_ojos») el 20-12-2026 a las 22:40 con el cierre de casos reales (v2, 67,2 s). Parte 1 de 2: la parte 2 debe salir 1-2 días después."
   }
  ]
 }
