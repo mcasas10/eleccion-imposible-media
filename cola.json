@@ -3,9 +3,25 @@
   {
    "id": "2026-12-19_cuerda",
    "titulo": "La cuerda",
-   "estado": "pendiente",
+   "estado": "programado",
    "creado_en": "2026-12-20T11:44+01:00",
-   "aprobado_en": null
+   "aprobado_en": null,
+   "programado_en": "2026-12-20T13:33+01:00",
+   "nota": "Programado a petición expresa del dueño en el chat el 20-12-2026 a las 13:26.",
+   "redes": {
+    "youtube": {
+     "hora": "2026-12-20T16:00+01:00",
+     "metricool_id": 476945376
+    },
+    "tiktok": {
+     "hora": "2026-12-20T18:00+01:00",
+     "metricool_id": 476945659
+    },
+    "instagram": {
+     "hora": "2026-12-20T18:00+01:00",
+     "metricool_id": 476945590
+    }
+   }
   }
  ]
 }
