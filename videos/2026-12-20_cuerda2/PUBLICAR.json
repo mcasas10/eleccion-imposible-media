@@ -1,43 +1,43 @@
 {
- "id": "2026-12-20_cuerda2",
- "titulo_interno": "Lo que pasó de verdad (parte 2 de La cuerda)",
- "youtube": {
-  "title": "Cortó la cuerda… y no murió",
-  "description": "Parte 2 de «¿Cortarías la cuerda?». Caso real: Siula Grande, Perú, 1985.\n¿Le perdonarías? Comenta A o B.\n\n#shorts #casoreal #supervivencia",
-  "tags": [
-   "caso real",
-   "supervivencia",
-   "tocando el vacío",
-   "joe simpson",
-   "simon yates",
-   "siula grande",
-   "dilema",
-   "elección imposible"
-  ],
-  "time": null,
-  "firstComment": "🅰️ LO PERDONO · 🅱️ NO LO PERDONO. ¿Viste la parte 1? Está en el canal 👆",
-  "related": "2026-12-19_cuerda"
- },
- "tiktok": {
-  "title": "Cortó la cuerda… y no murió",
-  "text": "Parte 2. Lo que pasó de verdad.\n👇 A o B: ¿le perdonarías?\n#casoreal #supervivencia #dilema #montaña #historias",
-  "time": null,
-  "firstComment": "A = lo perdono · B = no lo perdono. Parte 1 en el perfil 👆",
-  "nota": "Ideal: publicarlo en la app como RESPUESTA EN VÍDEO al comentario de la parte 1 que pregunte qué pasó (Metricool no puede hacerlo)."
- },
- "instagram": {
-  "text": "Cortó la cuerda. Y su compañero no murió: se arrastró días por el glaciar con la pierna rota.\nLo que pasó de verdad 👇 ¿Le perdonarías? Comenta A o B\n\n#casoreal #supervivencia #dilema #montaña #historias",
-  "time": null,
-  "firstComment": "🅰️ LO PERDONO · 🅱️ NO LO PERDONO. Parte 1 en el perfil 👆"
- },
- "portada": "thumb_A.jpg",
- "portada_alternativa": "thumb_B.jpg",
- "story": null,
- "duracion_s": 65.8,
- "fuentes": [
-  "Touching the Void (Joe Simpson, 1988)",
-  "Wikipedia: Touching the Void (book)",
-  "Red Bull: Joe Simpson interview",
-  "Sports Illustrated 2004 'Back to the brink'"
- ]
+  "id": "2026-12-20_cuerda2",
+  "titulo_interno": "Lo que pasó de verdad (parte 2 de La cuerda)",
+  "youtube": {
+    "title": "Cortó la cuerda… y no murió",
+    "description": "Parte 2 de «¿Cortarías la cuerda?». Historia real: Siula Grande, Perú, 1985.\n¿Le perdonarías? Comenta A o B.\n\n#shorts #historiareal #supervivencia",
+    "tags": [
+      "caso real",
+      "supervivencia",
+      "tocando el vacío",
+      "joe simpson",
+      "simon yates",
+      "siula grande",
+      "dilema",
+      "elección imposible"
+    ],
+    "time": null,
+    "firstComment": "🅰️ LO PERDONO · 🅱️ NO LO PERDONO. ¿Viste la parte 1? Está en el canal 👆",
+    "related": "2026-12-19_cuerda"
+  },
+  "tiktok": {
+    "title": "Cortó la cuerda… y no murió",
+    "text": "Parte 2. Lo que pasó de verdad. Historia real (Perú, 1985).\n👇 A o B: ¿le perdonarías?\n#historiareal #casoreal #supervivencia #dilema #montaña",
+    "time": null,
+    "firstComment": "A = lo perdono · B = no lo perdono. Parte 1 en el perfil 👆",
+    "nota": "Ideal: publicarlo en la app como RESPUESTA EN VÍDEO al comentario de la parte 1 que pregunte qué pasó (Metricool no puede hacerlo)."
+  },
+  "instagram": {
+    "text": "Historia real: Siula Grande, Perú, 1985. Le cortaron la cuerda… y no murió: se arrastró días por el glaciar con la pierna rota.\nLo que pasó de verdad 👇 ¿Le perdonarías? Comenta A o B\n\n#historiareal #casoreal #supervivencia #dilema #montaña",
+    "time": null,
+    "firstComment": "🅰️ LO PERDONO · 🅱️ NO LO PERDONO. Parte 1 en el perfil 👆"
+  },
+  "portada": "thumb_A.jpg",
+  "portada_alternativa": "thumb_B.jpg",
+  "story": null,
+  "duracion_s": 65.8,
+  "fuentes": [
+    "Touching the Void (Joe Simpson, 1988)",
+    "Wikipedia: Touching the Void (book)",
+    "Red Bull: Joe Simpson interview",
+    "Sports Illustrated 2004 'Back to the brink'"
+  ]
 }
