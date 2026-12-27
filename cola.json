@@ -70,7 +70,7 @@
   {
    "id": "2026-12-24_cena",
    "titulo": "La cena",
-   "estado": "programado",
+   "estado": "publicado_instagram",
    "creado_en": "2026-12-25T01:20+01:00",
    "aprobado_en": "2026-12-27T14:25:00+01:00",
    "paquete": "videos/2026-12-24_cena/PUBLICAR.json",
@@ -79,7 +79,8 @@
     "instagram": {
      "id": 488183105,
      "fecha": "2026-12-27T14:33:00+01:00",
-     "tipo": "REEL"
+     "tipo": "REEL",
+     "url": "https://www.instagram.com/reel/DhdC1ATzoHU/"
     }
    }
   }
