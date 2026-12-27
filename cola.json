@@ -66,6 +66,15 @@
    "solo_redes": [
     "instagram"
    ]
+  },
+  {
+   "id": "2026-12-24_cena",
+   "titulo": "La cena",
+   "estado": "aprobado",
+   "creado_en": "2026-12-25T01:20+01:00",
+   "aprobado_en": "2026-12-27T14:25:00+01:00",
+   "paquete": "videos/2026-12-24_cena/PUBLICAR.json",
+   "nota": "Propietario 27-12 14:25: «publícalo ahora en instagram». Solo Instagram aprobado. 71,0 s, voz tensa."
   }
  ]
 }
